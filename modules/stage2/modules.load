@@ -39,7 +39,6 @@ asix.ko
 audpkt_ion_dlkm.ko
 audio_pkt_dlkm.ko
 audio_prm_dlkm.ko
-aw87xxx_dlkm.ko
 ax88179_178a.ko
 bam_dma.ko
 onewire_gpio.ko
@@ -113,11 +112,11 @@ ehset.ko
 eud.ko
 xiaomi_touch.ko
 panel_event_notifier.ko
-focaltech_fts_i2c.ko
 fpc1020_platform_tee.ko
 qcom_ramdump.ko
 frpc-adsprpc.ko
 fs1815_dlkm.ko
+aw87xxx_dlkm.ko
 fsa4480_i2c.ko
 usbserial.ko
 ftdi_sio.ko
@@ -128,7 +127,6 @@ glink_probe.ko
 gnss.ko
 goodix_fp.ko
 goodix_ts.ko
-goodix_ts_9896.ko
 gpucc-khaje.ko
 gsim.ko
 hci_uart.ko
@@ -186,6 +184,8 @@ mi_thermal_interface.ko
 msm-mmrm.ko
 spmi-pmic-arb.ko
 msm_drm.ko
+focaltech_fts_i2c.ko
+goodix_ts_9896.ko
 msm_geni_serial.ko
 msm_kgsl.ko
 msm_lmh_dcvs.ko
